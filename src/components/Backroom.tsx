@@ -41,6 +41,9 @@ const photoScenes: Record<string, { layout: string; caption: string; label: stri
   "backroom-08": { layout: "portrait", caption: "꺄아아아아아아악", label: "안광력 MAX" },
   "backroom-09": { layout: "ticket", caption: "오늘은 승리한다 (롯데가, 두산이).", label: "ADMIT TWO / SAME TEAM" },
   "backroom-10": { layout: "celebration", caption: "잔 들어! 우리 팀 승리!", label: "VICTORY LAP!!!!" },
+  "1819": { layout: "poster", caption: "신랑 신부 등장! 축포 발사!", label: "WEDDING TOUR" },
+  "2694": { layout: "collage-lime", caption: "거울아, 둘 중에 누가 더 신났어?", label: "MIRROR CHECK" },
+  "3186": { layout: "collage-red", caption: "자기야, 앞에 과속방지턱!!!!", label: "NIGHT RUN" },
 };
 
 export default function Backroom({

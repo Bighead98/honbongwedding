@@ -181,8 +181,11 @@ h1 {
 .hero-photo .photo-placeholder {
   width: 100%;
   height: auto;
-  aspect-ratio: 2 / 3;
-  object-fit: contain;
+  aspect-ratio: 4 / 5;
+}
+.hero-photo img {
+  object-fit: cover;
+  object-position: center bottom;
 }
 .hero-event {
   padding-top: 27px;
@@ -445,6 +448,16 @@ h1 {
   height: 100%;
   object-fit: contain;
   transition: opacity 0.2s;
+}
+.gallery-thumb-wide {
+  grid-column: 1 / -1;
+  aspect-ratio: auto;
+}
+.gallery-thumb-wide img {
+  height: auto;
+}
+.gallery-thumb-wide .photo-placeholder {
+  aspect-ratio: 3 / 2;
 }
 .gallery-thumb:hover img {
   opacity: 0.88;

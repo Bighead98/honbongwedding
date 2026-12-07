@@ -17,20 +17,24 @@ export default function Gallery({ photos }: { photos: PhotoData[] }) {
   return (
     <>
       <div className="gallery-grid">
-        {photos.map((photo, i) => (
-          <button
-            key={photo.id}
-            className="gallery-thumb"
-            aria-label={`사진 ${i + 1} 확대 보기: ${photo.alt}`}
-            onClick={() => setIndex(i)}
-          >
-            <Photo
-              key={photo.src}
-              photo={photo}
-              sizes="(max-width: 480px) 46vw, 215px"
-            />
-          </button>
-        ))}
+        {photos.map((photo, i) => {
+          const landscape = photo.width !== undefined && photo.height !== undefined
+            && photo.width > photo.height;
+          return (
+            <button
+              key={photo.id}
+              className={landscape ? "gallery-thumb gallery-thumb-wide" : "gallery-thumb"}
+              aria-label={`사진 ${i + 1} 확대 보기: ${photo.alt}`}
+              onClick={() => setIndex(i)}
+            >
+              <Photo
+                key={photo.src}
+                photo={photo}
+                sizes={landscape ? "(max-width: 480px) 92vw, 434px" : "(max-width: 480px) 46vw, 215px"}
+              />
+            </button>
+          );
+        })}
       </div>
       {index !== null && (
         <Dialog
