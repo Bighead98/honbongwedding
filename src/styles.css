@@ -20,14 +20,14 @@
   src: url("../node_modules/@sun-typeface/suit/fonts/static/woff2/SUIT-ExtraBold.woff2") format("woff2");
 }
 :root {
-  --paper: #fcfaf4;
-  --outer: #e9e6df;
-  --ink: #202c3b;
-  --muted: #58616a;
-  --accent: #745a31;
-  --line: #ded8cc;
-  --control-line: #99866c;
-  --tint: #f3efe6;
+  --paper: #f9f8fa;
+  --outer: #e9e6ec;
+  --ink: #28232d;
+  --muted: #63596a;
+  --accent: #653b58;
+  --line: #ded6e2;
+  --control-line: #8e7c95;
+  --tint: #efebf3;
   --sans: "SUIT", -apple-system, BlinkMacSystemFont, sans-serif;
   --section-space: 72px;
   color: var(--ink);
@@ -102,7 +102,7 @@ svg {
   min-height: 100vh;
   margin: 0 auto;
   background: var(--paper);
-  box-shadow: 0 0 64px #202c3b12;
+  box-shadow: 0 0 64px #28232d12;
   word-break: keep-all;
   overflow-wrap: anywhere;
 }
@@ -163,14 +163,10 @@ svg {
   margin-top: 19px;
   margin-bottom: 31px;
 }
-.name-divider {
-  font-family: var(--sans);
-  font-size: clamp(14px, 4.2vw, 18px);
-  font-weight: 400;
-  font-style: normal;
+.hero h1 svg {
   color: var(--accent);
-  letter-spacing: 0;
-  white-space: nowrap;
+  fill: currentColor;
+  margin-inline: 2px;
 }
 .hero-photo {
   position: relative;
@@ -384,19 +380,19 @@ svg {
   position: relative;
 }
 .calendar .sunday {
-  color: #8c503b;
+  color: var(--accent);
 }
 .calendar .wedding-day {
   border-radius: 50%;
-  background: var(--ink);
+  background: var(--accent);
   color: #fff;
 }
 .wedding-day svg {
   position: absolute;
   right: -2px;
   top: -2px;
-  fill: var(--ink);
-  color: var(--ink);
+  fill: var(--accent);
+  color: var(--accent);
 }
 .d-day {
   margin-top: 25px;
@@ -739,8 +735,8 @@ svg {
 }
 .kakao-button {
   width: 100%;
-  border-color: var(--ink);
-  background: var(--ink);
+  border-color: var(--accent);
+  background: var(--accent);
   color: var(--paper);
 }
 .share-secondary {
@@ -871,7 +867,7 @@ svg {
 .dialog-backdrop {
   position: fixed;
   inset: 0;
-  background: #202c3bef;
+  background: #28232def;
   z-index: 100;
   display: flex;
   justify-content: center;
@@ -1063,10 +1059,10 @@ svg {
   display: block;
   width: var(--petal-size);
   height: calc(var(--petal-size) * 1.5);
-  border: 1px solid #c7869c66;
+  border: 1px solid #84597d55;
   border-radius: 80% 12% 76% 38%;
-  background: linear-gradient(145deg, #fff5df, #e5a8b9);
-  box-shadow: 0 1px 3px #714b582b;
+  background: linear-gradient(145deg, #fffaff, #c5aecf);
+  box-shadow: 0 1px 3px #56385830;
   opacity: 0.82;
   pointer-events: none;
   will-change: transform, opacity;
@@ -1074,7 +1070,7 @@ svg {
 }
 
 .hero-petal:nth-child(even) {
-  background: linear-gradient(145deg, #fffaf0, #f0d7c3);
+  background: linear-gradient(145deg, #fff, #d9c4df);
 }
 
 @supports (height: 1cqh) {

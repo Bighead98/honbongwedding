@@ -456,9 +456,9 @@ export default function App() {
           <p className="hero-prelude">
             {thanks ? "함께해 주셔서 감사합니다" : config.text.opening}
           </p>
-          <h1>
+          <h1 aria-label={`${config.couple.groom} 그리고 ${config.couple.bride}`}>
             {config.couple.groom}
-            <span className="name-divider">그리고</span>
+            <Icon name="heart" size={19} />
             {config.couple.bride}
           </h1>
           <div className="hero-photo">
