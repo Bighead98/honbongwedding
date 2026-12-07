@@ -20,16 +20,15 @@
   src: url("../node_modules/@sun-typeface/suit/fonts/static/woff2/SUIT-ExtraBold.woff2") format("woff2");
 }
 :root {
-  --paper: #fff9f7;
-  --outer: #f2e6e3;
-  --ink: #49373c;
-  --muted: #755d65;
-  --accent: #935266;
-  --line: #e5cbd1;
-  --control-line: #b07d8e;
-  --tint: #f9edef;
+  --paper: #fcfaf4;
+  --outer: #e9e6df;
+  --ink: #202c3b;
+  --muted: #58616a;
+  --accent: #745a31;
+  --line: #ded8cc;
+  --control-line: #99866c;
+  --tint: #f3efe6;
   --sans: "SUIT", -apple-system, BlinkMacSystemFont, sans-serif;
-  --display-font: "Gowun Dodum", var(--sans);
   --section-space: 72px;
   color: var(--ink);
   font-family: var(--sans);
@@ -69,8 +68,8 @@ a {
 }
 button:disabled {
   cursor: default;
-  color: #89777c;
-  background: #f6edef;
+  color: #696c6d;
+  background: var(--tint);
   opacity: 0.8;
 }
 button:disabled svg {
@@ -103,7 +102,7 @@ svg {
   min-height: 100vh;
   margin: 0 auto;
   background: var(--paper);
-  box-shadow: 0 0 70px #6e3d4c14;
+  box-shadow: 0 0 64px #202c3b12;
   word-break: keep-all;
   overflow-wrap: anywhere;
 }
@@ -121,6 +120,7 @@ svg {
   justify-content: space-between;
   gap: 8px;
   min-height: 48px;
+  border-bottom: 1px solid var(--line);
 }
 .eyebrow {
   color: var(--accent);
@@ -145,8 +145,7 @@ svg {
   color: var(--accent);
 }
 .hero-prelude {
-  font-family: var(--display-font);
-  font-size: clamp(19px, 5.6vw, 24px);
+  font-size: clamp(17px, 4.9vw, 21px);
   font-weight: 400;
   color: var(--accent);
   margin-top: 38px;
@@ -156,19 +155,18 @@ svg {
   display: flex;
   align-items: center;
   justify-content: center;
-  font-family: var(--display-font);
-  font-size: clamp(27px, 8.4vw, 43px);
-  font-weight: 400;
+  font-size: clamp(27px, 8.7vw, 42px);
+  font-weight: 600;
   line-height: 1.3;
-  letter-spacing: 0;
-  gap: 7px;
+  letter-spacing: -0.045em;
+  gap: clamp(7px, 2.1vw, 13px);
   margin-top: 19px;
   margin-bottom: 31px;
 }
 .name-divider {
   font-family: var(--sans);
-  font-size: clamp(15px, 4.7vw, 20px);
-  font-weight: 600;
+  font-size: clamp(14px, 4.2vw, 18px);
+  font-weight: 400;
   font-style: normal;
   color: var(--accent);
   letter-spacing: 0;
@@ -221,24 +219,14 @@ svg {
   margin-bottom: 32px;
 }
 .section-title h2 {
-  font-family: var(--display-font);
-  font-size: 29px;
-  font-weight: 400;
-  line-height: 1.5;
-  letter-spacing: 0;
-  margin-top: 10px;
-}
-.date-section .section-title h2,
-.gallery-section .section-title h2,
-.location-section .section-title h2,
-.accounts-section .section-title h2 {
-  font-family: var(--sans);
   font-size: 26px;
   font-weight: 600;
+  line-height: 1.5;
+  letter-spacing: -0.035em;
+  margin-top: 10px;
 }
 .invitation-text {
-  font-family: var(--display-font);
-  font-size: 22px;
+  font-size: 20px;
   font-weight: 400;
   line-height: 1.8;
   letter-spacing: 0.01em;
@@ -250,13 +238,13 @@ svg {
   width: 100%;
   margin: 34px auto 0;
   padding: 20px 18px;
-  border: 1px solid #cda8b3;
+  border: 1px solid var(--line);
   border-radius: 4px;
-  background: #f7e7eb;
+  background: var(--tint);
   font-size: 20px;
   font-weight: 600;
   line-height: 1.75;
-  color: #6e3c4c;
+  color: var(--ink);
   overflow-wrap: anywhere;
 }
 .families {
@@ -274,9 +262,8 @@ svg {
   margin-top: 18px;
 }
 .families strong {
-  font-family: var(--display-font);
-  font-size: 25px;
-  font-weight: 400;
+  font-size: 22px;
+  font-weight: 600;
   letter-spacing: 0;
   white-space: nowrap;
 }
@@ -397,19 +384,19 @@ svg {
   position: relative;
 }
 .calendar .sunday {
-  color: #a35565;
+  color: #8c503b;
 }
 .calendar .wedding-day {
   border-radius: 50%;
-  background: var(--accent);
+  background: var(--ink);
   color: #fff;
 }
 .wedding-day svg {
   position: absolute;
   right: -2px;
   top: -2px;
-  fill: var(--accent);
-  color: var(--accent);
+  fill: var(--ink);
+  color: var(--ink);
 }
 .d-day {
   margin-top: 25px;
@@ -440,7 +427,7 @@ svg {
   padding: 0;
   border: none;
   display: block;
-  background: #f1e1e4;
+  background: var(--tint);
   aspect-ratio: 2 / 3;
   overflow: hidden;
 }
@@ -483,7 +470,7 @@ svg {
   margin: 8px 0 17px;
 }
 .map-placeholder {
-  background: #f8ecef;
+  background: var(--tint);
   min-height: 188px;
   display: flex;
   flex-direction: column;
@@ -519,15 +506,16 @@ svg {
 }
 .venue-map {
   margin: 0;
+  overflow: hidden;
+  border: 1px solid var(--line);
+  border-radius: 6px;
+  background: var(--tint);
 }
-.venue-map img {
+.venue-map iframe {
+  display: block;
   width: 100%;
-  height: auto;
-}
-.venue-map-enlarge {
-  margin-top: 12px;
-  min-height: 48px;
-  font-size: 18px;
+  height: 276px;
+  border: 0;
 }
 .venue-website {
   display: inline-block;
@@ -646,7 +634,7 @@ svg {
 }
 .account {
   padding: 20px 17px;
-  background: #fff8f7;
+  background: var(--paper);
 }
 .account + .account {
   margin-top: 10px;
@@ -722,8 +710,7 @@ svg {
   color: var(--accent);
 }
 .closing-text {
-  font-family: var(--display-font);
-  font-size: 22px;
+  font-size: 20px;
   font-weight: 400;
   line-height: 1.8;
   margin-top: 21px;
@@ -734,9 +721,8 @@ svg {
   justify-content: center;
   align-items: baseline;
   gap: 6px 10px;
-  font-family: var(--display-font);
-  font-size: 30px;
-  font-weight: 400;
+  font-size: 27px;
+  font-weight: 600;
   margin-top: 27px;
   letter-spacing: 0;
 }
@@ -753,8 +739,9 @@ svg {
 }
 .kakao-button {
   width: 100%;
-  border-color: var(--control-line);
-  background: #f0d8df;
+  border-color: var(--ink);
+  background: var(--ink);
+  color: var(--paper);
 }
 .share-secondary {
   display: flex;
@@ -836,7 +823,7 @@ svg {
   font-size: 18px;
 }
 .photo-placeholder {
-  background: #f3e6e9;
+  background: var(--tint);
   color: var(--accent);
   display: flex;
   flex-direction: column;
@@ -861,7 +848,7 @@ svg {
   width: max-content;
   max-width: calc(100vw - 32px);
   padding: 13px 21px;
-  background: #563b45;
+  background: var(--ink);
   color: #fff;
   font-size: 16px;
   line-height: 1.7;
@@ -884,7 +871,7 @@ svg {
 .dialog-backdrop {
   position: fixed;
   inset: 0;
-  background: #34242bef;
+  background: #202c3bef;
   z-index: 100;
   display: flex;
   justify-content: center;
@@ -1063,48 +1050,57 @@ svg {
   display: block;
   overflow: hidden;
   contain: layout paint;
+  container-type: size;
   pointer-events: none;
   user-select: none;
 }
 
 .hero-petal {
+  --petal-fall-distance: 720px;
   position: absolute;
-  top: -10%;
+  top: -24px;
   left: var(--petal-left);
   display: block;
   width: var(--petal-size);
   height: calc(var(--petal-size) * 1.5);
+  border: 1px solid #c7869c66;
   border-radius: 80% 12% 76% 38%;
-  background: linear-gradient(145deg, #f9dce3, #d7a0af);
-  opacity: 0;
+  background: linear-gradient(145deg, #fff5df, #e5a8b9);
+  box-shadow: 0 1px 3px #714b582b;
+  opacity: 0.82;
   pointer-events: none;
-  animation: hero-petal-fall var(--petal-duration) var(--petal-delay) linear infinite;
+  will-change: transform, opacity;
+  animation: hero-petal-fall var(--petal-duration) var(--petal-delay) linear infinite both;
+}
+
+.hero-petal:nth-child(even) {
+  background: linear-gradient(145deg, #fffaf0, #f0d7c3);
+}
+
+@supports (height: 1cqh) {
+  .hero-petal {
+    --petal-fall-distance: calc(100cqh + 48px);
+  }
 }
 
 @keyframes hero-petal-fall {
   0% {
-    top: -10%;
     opacity: 0;
-    transform: translateX(0) rotate(0deg);
+    transform: translate3d(0, 0, 0) rotate(0deg);
   }
-  12% {
-    opacity: 0.6;
+  8% {
+    opacity: 0.88;
   }
-  48% {
-    transform: translateX(calc(var(--petal-drift) * -0.4)) rotate(110deg);
+  50% {
+    transform: translate3d(calc(var(--petal-drift) * -0.35), calc(var(--petal-fall-distance) * 0.5), 0) rotate(calc(var(--petal-turn) * 0.45));
   }
-  86% {
-    opacity: 0.5;
+  90% {
+    opacity: 0.82;
   }
   100% {
-    top: 110%;
     opacity: 0;
-    transform: translateX(var(--petal-drift)) rotate(var(--petal-turn));
+    transform: translate3d(var(--petal-drift), var(--petal-fall-distance), 0) rotate(var(--petal-turn));
   }
-}
-
-.invitation[data-motion="off"] .hero-petals {
-  display: none;
 }
 
 @media (prefers-reduced-motion: reduce) {

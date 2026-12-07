@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="ko">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>웨딩 시그니처 카카오 지도</title>
+    <style>
+      body { margin: 0; background: #f3efe6; }
+      #daumRoughmapContainer1796625945801 { width: 100%; box-sizing: border-box; }
+      .map-fallback { margin: 24px; font: 16px/1.6 system-ui, sans-serif; text-align: center; }
+      .map-fallback a { color: #202c3b; }
+      .root_daum_roughmap:not(:empty) + .map-fallback { display: none; }
+    </style>
+  </head>
+  <body>
+    <div id="daumRoughmapContainer1796625945801" class="root_daum_roughmap root_daum_roughmap_landing"></div>
+    <p class="map-fallback">
+      <a href="https://place.map.kakao.com/803348028" target="_blank" rel="noopener noreferrer">카카오맵에서 웨딩 시그니처 보기</a>
+    </p>
+    <script charset="UTF-8" class="daum_roughmap_loader_script" src="https://t1.kakaocdn.net/kakaomapweb/roughmap/loader/prod/roughmapLoader.js"></script>
+    <script>
+      if (window.daum?.roughmap?.Lander) {
+        new daum.roughmap.Lander({
+          timestamp: "1796625945801",
+          key: "6b388evuwfa",
+          mapHeight: "240"
+        }).render();
+      }
+    </script>
+  </body>
+</html>

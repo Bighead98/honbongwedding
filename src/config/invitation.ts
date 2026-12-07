@@ -54,8 +54,7 @@ export interface Invitation {
     parking: string[];
     parkingLots?: { name: string; address?: string }[];
     notices?: string[];
-    mapImage?: string;
-    mapAlt?: string;
+    mapEmbed?: string;
     naverUrl?: string;
     kakaoUrl?: string;
     website?: string;
@@ -176,8 +175,7 @@ export const invitation: Invitation = {
     notices: [
       "예식장 내 ATM이 없습니다. 가장 가까운 ATM은 옆 건물 우리은행에 있습니다.",
     ], // 사용자 제공, 기기 운영 여부는 예식 전 확인
-    mapImage: "/images/venue-map.svg",
-    mapAlt: "합정역 2번 출구에서 양화로를 따라 홍대입구역 방향으로 약 4분 걸으면 우리은행 옆 웨딩 시그니처에 도착합니다. 홍대입구역 1번 출구에서는 약 11분입니다.",
+    mapEmbed: "/venue-kakao-map.html",
     website: "https://signatureconvention.com/32",
     naverUrl: "https://naver.me/xFLuQhhM", // 공식 오시는 길에서 제공하는 장소 링크
     kakaoUrl: "https://place.map.kakao.com/803348028",

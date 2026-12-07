@@ -14,14 +14,6 @@ export default defineConfig({
   plugins: [
     react(),
     {
-      name: "fontsource-woff2-only",
-      enforce: "pre",
-      transform(code, id) {
-        if (id.includes("@fontsource") && id.endsWith(".css"))
-          return code.replace(/,\s*url\([^)]*\.woff\)\s*format\('woff'\)/g, "");
-      },
-    },
-    {
       name: "invitation-static-metadata",
       transformIndexHtml(html, context) {
         let origin = context.server ? "http://localhost:5173" : "";

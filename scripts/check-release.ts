@@ -15,7 +15,7 @@ const media = [
     ...(p.srcSet?.split(",").map((s) => s.trim().split(" ")[0]) ?? []),
   ]);
 media.push(invitation.share.image);
-if (invitation.venue.mapImage) media.push(invitation.venue.mapImage);
+if (invitation.venue.mapEmbed) media.push(invitation.venue.mapEmbed);
 if (invitation.music.src) media.push(invitation.music.src);
 if (invitation.backroom?.music.src) media.push(invitation.backroom.music.src);
 if (invitation.backroom?.video) {

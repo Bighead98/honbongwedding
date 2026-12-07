@@ -1,25 +1,16 @@
-import { useState } from "react";
 import type { Invitation } from "../config/invitation";
 import Icon from "./Icon";
 export default function VenueMap({ venue }: { venue: Invitation["venue"] }) {
-  const [failed, setFailed] = useState(false);
-  if (venue.confirmed && venue.mapImage && !failed)
+  if (venue.confirmed && venue.mapEmbed)
     return (
-      <figure className="venue-map">
-        <img
-          src={venue.mapImage}
-          alt={venue.mapAlt || `${venue.name} 약도`}
-          width={720}
-          height={468}
+      <div className="venue-map">
+        <iframe
+          src={venue.mapEmbed}
+          title={`${venue.name} 카카오 지도`}
           loading="lazy"
-          onError={() => setFailed(true)}
+          sandbox="allow-scripts allow-popups allow-popups-to-escape-sandbox"
         />
-        <figcaption>
-          <a className="button venue-map-enlarge" href={venue.mapImage} target="_blank" rel="noreferrer">
-            약도 크게 보기
-          </a>
-        </figcaption>
-      </figure>
+      </div>
     );
   return (
     <div className="map-placeholder">
