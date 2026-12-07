@@ -20,7 +20,7 @@ export function useReveal(policy: MotionPolicy = "auto") {
     const container = root.current;
     const elements = Array.from(
       container.querySelectorAll<HTMLElement>(
-        ".hero-prelude, .hero h1, .hero-photo, .hero-event, .section-title, .invitation-text p, .families > p, .invitation-notice, .calendar, .gallery-thumb, .venue-map, .directions > div, .account-group, .closing-photo, .closing-content",
+        ".hero-prelude, .hero h1, .hero-event, .section-title, .invitation-text p, .families > p, .invitation-notice, .calendar, .gallery-thumb, .venue-map, .directions > div, .account-group, .closing-photo, .closing-content",
       ),
     );
     const reveal = (element: Element) => element.classList.remove("reveal-pending");
@@ -41,7 +41,7 @@ export function useReveal(policy: MotionPolicy = "auto") {
         element.classList.add("reveal-photo");
         element.style.setProperty("--reveal-x", index % 2 === 0 ? "-14px" : "14px");
         element.style.setProperty("--reveal-delay", `${(index % 2) * 110}ms`);
-      } else if (element.matches(".hero-photo, .closing-photo, .venue-map")) {
+      } else if (element.matches(".closing-photo, .venue-map")) {
         element.classList.add("reveal-photo");
       } else if (element.matches(".invitation-text p, .families > p, .directions > div, .account-group")) {
         element.style.setProperty("--reveal-delay", `${Math.min(index * 85, 255)}ms`);

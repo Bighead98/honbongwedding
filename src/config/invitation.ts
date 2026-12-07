@@ -283,9 +283,9 @@ export const invitation: Invitation = {
   ],
   privacy: { showContacts: false, showAccounts: true, consentConfirmed: false },
   photos: {
-    hero: finalPhoto("0070", "흰 테이블에 기대어 미소 짓는 소정과 소정을 바라보는 호정"),
+    hero: finalPhoto("0457", "흰 부케를 든 소정과 나란히 선 호정"),
     gallery: [
-      finalPhoto("0457", "흰 부케를 든 소정과 나란히 선 호정"),
+      finalPhoto("0070", "흰 테이블에 기대어 미소 짓는 소정과 소정을 바라보는 호정"),
       finalPhoto("0562", "부케를 무릎에 놓고 마주 보며 웃는 두 사람"),
       photo("1065", "밝은 문 앞에 나란히 선 소정과 호정"),
       photo("1362", "창가에서 흰 드레스와 부케를 함께한 소정"),
@@ -327,7 +327,7 @@ export const invitation: Invitation = {
     title: "이호정 · 박소정의 결혼 소식",
     description:
       "2027년 7월 3일 토요일 오후 4시 20분 · 웨딩 시그니처 2층 트리니티 홀",
-    image: "/images/og-cover-final.jpg",
+    image: "/images/og-cover-0457.jpg",
     imageSample: false,
     kakaoJavaScriptKey: "", // 공개 가능한 JavaScript 키만. REST/Admin 키·토큰은 넣지 마세요.
   },
