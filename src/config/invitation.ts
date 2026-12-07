@@ -296,7 +296,6 @@ export const invitation: Invitation = {
       photo("1499", "도시가 보이는 창가에서 호정의 어깨에 기대는 소정"),
       finalPhoto("1872", "한 장의 베일 아래에서 서로를 바라보는 두 사람"),
       photo("2073", "계단에서 입을 맞추는 두 사람"),
-      finalPhoto("2298", "검은 배경 앞에서 호정의 어깨에 손을 얹은 소정"),
       finalPhoto("3280", "밤길 난간 옆에서 손을 잡고 마주 보는 두 사람", 640),
     ],
     closing: finalPhoto("3425", "밤의 횡단보도에서 손을 잡고 함께 걷는 두 사람"),
@@ -308,6 +307,7 @@ export const invitation: Invitation = {
     photos: [
       { ...finalPhoto("3362", "픽셀 선글라스를 살짝 내리고 흰 셔츠 차림으로 나란히 선 두 사람"), id: "backroom-01" },
       { ...finalPhoto("2620", "밤 창가의 가죽 의자에 나란히 앉아 부케와 함께 포즈를 취한 두 사람"), id: "backroom-02" },
+      finalPhoto("2298", "검은 배경 앞에서 호정의 어깨에 손을 얹은 소정"),
       backroomPhoto("03", "에겐남 글자가 적힌 검은 티셔츠를 입고 책상 앞에 앉은 모습", 1280),
       finalPhoto("1819", "선글라스를 쓰고 부케와 포스터를 들어 올린 두 사람"),
       backroomPhoto("04", "금색 꽃 조형물 앞에서 선글라스를 쓰고 브이 포즈로 웃는 두 사람", 720),
