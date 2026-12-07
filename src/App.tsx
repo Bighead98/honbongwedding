@@ -458,7 +458,7 @@ export default function App() {
           </p>
           <h1 aria-label={`${config.couple.groom} 그리고 ${config.couple.bride}`}>
             {config.couple.groom}
-            <Icon name="heart" size={19} />
+            <Icon name="heart" size={34} />
             {config.couple.bride}
           </h1>
           <div className="hero-photo">
