@@ -1,17 +1,40 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="720" height="480" viewBox="0 0 720 480" role="img" aria-labelledby="title desc" font-family="SUIT, sans-serif" font-weight="600">
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="468" viewBox="0 0 720 468" role="img" aria-labelledby="title desc" font-family="system-ui, sans-serif">
   <title id="title">웨딩 시그니처 약도</title>
-  <desc id="desc">오른쪽 합정역 2번 출구에서 왼쪽 홍대입구 방향으로 양화로를 따라 도보 약 4분. 웨딩 시그니처는 우리은행 옆에 있습니다.</desc>
-  <rect width="720" height="480" fill="#f0f0e8"/>
-  <g fill="#e3e5da"><rect x="465" y="44" width="220" height="81" rx="3"/><rect x="310" y="44" width="130" height="81" rx="3"/><rect x="34" y="44" width="166" height="81" rx="3"/><rect x="532" y="300" width="150" height="127" rx="3"/><rect x="350" y="300" width="162" height="127" rx="3"/><rect x="218" y="331" width="114" height="96" rx="3"/><rect x="34" y="302" width="165" height="125" rx="3"/></g>
-  <path d="M0 222H720" fill="none" stroke="#fff" stroke-width="105"/>
-  <path d="M0 222H720" stroke="#d0d5c6" stroke-width="2" stroke-dasharray="13 9"/>
-  <g text-anchor="middle" fill="#656e59"><text x="110" y="193" font-size="28">양화로</text><text x="120" y="258" font-size="24">← 홍대입구 방향</text></g>
-  <g transform="translate(639 209)"><circle r="23" fill="#668355"/><text y="8" font-size="24" text-anchor="middle" fill="#fff">2</text></g>
-  <g text-anchor="middle" fill="#4a5740"><text x="639" y="164" font-size="30">합정역</text><text x="639" y="282" font-size="24">2번 출구</text></g>
-  <path d="M594 252H390V287" stroke="#8c9575" stroke-width="4" stroke-dasharray="6 6" fill="none"/>
-  <path d="m380 280 10 10 10-10" fill="none" stroke="#8c9575" stroke-width="4"/>
-  <text x="500" y="237" font-size="24" text-anchor="middle" fill="#667052">도보 약 4분</text>
-  <rect x="336" y="300" width="162" height="101" rx="4" fill="#869273"/>
-  <g fill="#fff" text-anchor="middle"><text x="417" y="334" font-size="24">웨딩 시그니처</text><text x="417" y="370" font-size="22">2F 트리니티 홀</text></g>
-  <text x="284" y="370" font-size="24" text-anchor="middle" fill="#657052">우리은행</text>
+  <desc id="desc">예식장은 오른쪽 합정역 2번 출구와 왼쪽 홍대입구역 1번 출구 사이, 양화로 우리은행 옆입니다. 합정역에서 약 4분, 홍대입구역에서 약 11분 걸립니다.</desc>
+  <rect x="1" y="1" width="718" height="466" rx="22" fill="#fbf0f1" stroke="#e0c2c9" stroke-width="2"/>
+  <g fill="#f1e1e6">
+    <rect x="29" y="35" width="182" height="69" rx="10"/>
+    <rect x="238" y="35" width="138" height="69" rx="10"/>
+    <rect x="404" y="35" width="124" height="69" rx="10"/>
+    <rect x="554" y="35" width="136" height="69" rx="10"/>
+    <rect x="30" y="273" width="129" height="110" rx="10"/>
+    <rect x="572" y="274" width="117" height="109" rx="10"/>
+  </g>
+  <path d="M1 171H719" fill="none" stroke="#fff" stroke-width="95"/>
+  <path d="M1 171H719" fill="none" stroke="#e5cbd1" stroke-width="3" stroke-dasharray="12 10"/>
+  <text x="360" y="158" text-anchor="middle" fill="#6f4856" font-size="28" font-weight="700">양화로</text>
+  <path d="M120 201H360M600 201H360V250" fill="none" stroke="#ae5871" stroke-width="5" stroke-dasharray="7 8" stroke-linecap="round"/>
+  <path d="m350 241 10 10 10-10" fill="none" stroke="#ae5871" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+  <g text-anchor="middle" font-weight="700">
+    <rect x="27" y="77" width="186" height="47" rx="23" fill="#725a81"/>
+    <text x="120" y="109" font-size="28" fill="#fff">홍대입구역</text>
+    <rect x="519" y="77" width="173" height="47" rx="23" fill="#725a81"/>
+    <text x="605" y="109" font-size="28" fill="#fff">합정역</text>
+    <circle cx="120" cy="201" r="23" fill="#fff9f7" stroke="#725a81" stroke-width="3"/>
+    <circle cx="600" cy="201" r="23" fill="#fff9f7" stroke="#725a81" stroke-width="3"/>
+    <text x="120" y="209" fill="#584166" font-size="24">1</text>
+    <text x="600" y="209" fill="#584166" font-size="24">2</text>
+    <text x="120" y="258" fill="#5d434d" font-size="25">1번 출구</text>
+    <text x="600" y="258" fill="#5d434d" font-size="25">2번 출구</text>
+    <text x="227" y="189" fill="#8c4960" font-size="24">약 11분</text>
+    <text x="485" y="189" fill="#8c4960" font-size="24">약 4분</text>
+  </g>
+  <rect x="169" y="287" width="131" height="94" rx="11" fill="#fff9f7" stroke="#d0abba" stroke-width="2"/>
+  <text x="234" y="342" text-anchor="middle" font-size="25" font-weight="700" fill="#654654">우리은행</text>
+  <rect x="312" y="263" width="246" height="124" rx="14" fill="#944f66"/>
+  <g text-anchor="middle" fill="#fff" font-weight="700">
+    <text x="435" y="313" font-size="31">웨딩 시그니처</text>
+    <text x="435" y="355" font-size="26">2층 트리니티 홀</text>
+  </g>
+  <text x="360" y="432" text-anchor="middle" fill="#765a64" font-size="22">위치 관계를 나타낸 약도입니다</text>
 </svg>

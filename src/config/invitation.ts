@@ -50,9 +50,12 @@ export interface Invitation {
     lat: number | null;
     lng: number | null;
     transit: string[];
+    bus?: { stops: string[]; routes: { label: string; numbers: string[] }[] };
     parking: string[];
+    parkingLots?: { name: string; address?: string }[];
     notices?: string[];
     mapImage?: string;
+    mapAlt?: string;
     naverUrl?: string;
     kakaoUrl?: string;
     website?: string;
@@ -149,19 +152,33 @@ export const invitation: Invitation = {
     lat: null,
     lng: null,
     transit: [
-      "합정역 2번 출구에서 도보 약 4분",
-      "홍대입구역 1번 출구에서 도보 약 11분",
+      "2호선, 6호선 합정역 2번 출구에서 도보 약 4분",
+      "2호선, 공항철도, 경의중앙선 홍대입구역 1번 출구에서 도보 약 11분",
     ],
+    bus: {
+      stops: ["서교동", "우리은행서교동지점", "합정역"],
+      routes: [
+        { label: "간선", numbers: ["271", "602", "603", "604", "761"] },
+        { label: "지선", numbers: ["5712", "5714", "6712", "6716", "7612", "7734", "7739"] },
+        { label: "마을", numbers: ["마포08", "마포09", "마포15", "마포16"] },
+        { label: "광역", numbers: ["3100", "1000", "1100", "1101", "1200", "1300", "1301", "1302", "1601"] },
+      ],
+    },
     parking: [
-      "일반 하객은 입차 시간 기준 2시간 무료입니다.",
-      "본 건물 · H스퀘어 · 서교빌딩 주차장을 이용합니다.",
+      "하객은 입차 시간부터 2시간 무료입니다.",
       "건물 정문에서 주차요원의 안내를 받아주세요.",
+    ],
+    parkingLots: [
+      { name: "제1주차장 웨딩 시그니처 본관", address: "서울특별시 마포구 양화로 87" },
+      { name: "제2주차장 H스퀘어", address: "서울특별시 마포구 양화로 81" },
+      { name: "제3주차장 서교빌딩", address: "서울특별시 마포구 양화로 78" },
     ],
     notices: [
       "예식장 내 ATM이 없습니다. 가장 가까운 ATM은 옆 건물 우리은행에 있습니다.",
     ], // 사용자 제공, 기기 운영 여부는 예식 전 확인
     mapImage: "/images/venue-map.svg",
-    website: "https://signatureconvention.com/",
+    mapAlt: "합정역 2번 출구에서 양화로를 따라 홍대입구역 방향으로 약 4분 걸으면 우리은행 옆 웨딩 시그니처에 도착합니다. 홍대입구역 1번 출구에서는 약 11분입니다.",
+    website: "https://signatureconvention.com/32",
     naverUrl: "https://naver.me/xFLuQhhM", // 공식 오시는 길에서 제공하는 장소 링크
     kakaoUrl: "https://place.map.kakao.com/803348028",
   },

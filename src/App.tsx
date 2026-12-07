@@ -16,6 +16,8 @@ import Photo from "./components/Photo";
 import Gallery from "./components/Gallery";
 import Dialog from "./components/Dialog";
 import VenueMap from "./components/VenueMap";
+import TravelDirections from "./components/TravelDirections";
+import HeroPetals from "./components/HeroPetals";
 import Chrysanthemum from "./components/Chrysanthemum";
 import SecretEntrance from "./components/SecretEntrance";
 import Backroom from "./components/Backroom";
@@ -465,6 +467,7 @@ export default function App() {
               photo={config.photos.hero}
               eager
             />
+            {config.photos.hero && !inBackroom && <HeroPetals />}
           </div>
           {!thanks && (
             <div className="hero-event">
@@ -617,31 +620,9 @@ export default function App() {
               )}
             </div>
             {config.venue.website && (
-              <a className="venue-website" href={config.venue.website} target="_blank" rel="noopener noreferrer">예식장 홈페이지</a>
+              <a className="venue-website" href={config.venue.website} target="_blank" rel="noopener noreferrer">예식장 공식 교통 안내 ↗</a>
             )}
-            <div className="directions">
-              <div>
-                <h3>대중교통</h3>
-                {config.venue.transit.length ? (
-                  config.venue.transit.map((line, i) => <p key={i}>{line}</p>)
-                ) : (
-                  <p className="muted">지하철 · 버스 안내를 준비 중입니다.</p>
-                )}
-              </div>
-              <div>
-                <h3>자가용 및 주차</h3>
-                {config.venue.parking.length ? (
-                  config.venue.parking.map((line, i) => <p key={i}>{line}</p>)
-                ) : (
-                  <p className="muted">
-                    주차 위치와 이용 안내를 준비 중입니다.
-                  </p>
-                )}
-              </div>
-              {config.venue.notices?.length ? (
-                <div><h3>ATM 안내</h3>{config.venue.notices.map((line, i) => <p key={i}>{line}</p>)}</div>
-              ) : null}
-            </div>
+            <TravelDirections venue={config.venue} />
           </section>
         )}
         {!thanks && config.privacy.showContacts && (

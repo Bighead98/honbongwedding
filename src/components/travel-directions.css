@@ -1,0 +1,89 @@
+.directions > .travel-card {
+  margin-top: 12px;
+  padding: 18px 16px;
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  background: var(--tint);
+}
+
+.travel-card h3 {
+  color: var(--accent);
+}
+
+.travel-lines,
+.travel-parking-list {
+  padding: 0;
+  margin: 0;
+  list-style: none;
+  font-size: 17px;
+  line-height: 1.65;
+}
+
+.travel-lines li + li {
+  margin-top: 6px;
+}
+
+.directions .travel-stops {
+  font-size: 17px;
+  line-height: 1.65;
+}
+
+.travel-stops strong {
+  display: block;
+}
+
+.travel-routes {
+  display: grid;
+  gap: 8px;
+  margin: 8px 0 0;
+}
+
+.travel-routes > div {
+  display: grid;
+  grid-template-columns: 48px minmax(0, 1fr);
+  align-items: baseline;
+  column-gap: 10px;
+}
+
+.travel-routes dt {
+  padding: 1px 4px;
+  border: 1px solid var(--line);
+  border-radius: 6px;
+  background: var(--paper);
+  color: var(--accent);
+  text-align: center;
+  font-size: 15px;
+  font-weight: 600;
+}
+
+.travel-routes dd {
+  margin: 0;
+  font-size: 17px;
+  line-height: 1.55;
+}
+
+.directions .travel-route-label {
+  margin-top: 15px;
+  color: var(--muted);
+  font-size: 16px;
+}
+
+.travel-parking-list {
+  margin-top: 13px;
+  border-top: 1px solid var(--line);
+}
+
+.travel-parking-list li {
+  padding-top: 10px;
+}
+
+.travel-parking-list a {
+  display: flex;
+  align-items: center;
+  min-height: 44px;
+  color: var(--muted);
+  font-size: 16px;
+  line-height: 1.5;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
